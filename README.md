@@ -58,7 +58,7 @@ Transformo ideias em aplicações web, interfaces interativas e soluções móve
 Estou sempre disponível para trocar ideias sobre desenvolvimento web/mobile, projetos em equipa e oportunidades na área tecnológica.
 
 - 🌐 GitHub: [@alexandredgomes](https://github.com/alexandredgomes)
-- 💼 LinkedIn: [alexandredanielgomes] (https://www.linkedin.com/in/alexandredanielgomes)
-- ✉️ Email: [alexandredgomes] (Alexandredanielgomes524@gmail.com)
+- 💼 LinkedIn: [@alexandredanielgomes] (https://www.linkedin.com/in/alexandredanielgomes)
+- ✉️ Email: [@alexandredgomes] (Alexandredanielgomes524@gmail.com)
 
 *Obrigado por visitares o meu perfil!* ⭐
